@@ -15,7 +15,7 @@ import PackageDescription
     targets: [
         .binaryTarget(
             name: "GSSDK",
-            url: "https://s3.amazonaws.com/tgl.geniusscan.sdk/GSSDK-6.7.0.xcframework.zip",
-            checksum: "f8bda09d524db2fedcef365bb973ae3b0b3f61d436e61ba90c5ce4367fafab9b")
+            url: "https://s3.amazonaws.com/tgl.geniusscan.sdk/GSSDK-6.7.1.xcframework.zip",
+            checksum: "28b5af61d06c47c67049c30c9401d36ab0fe27b5f8783819d0edafb6a3c42287")
     ]
 )
